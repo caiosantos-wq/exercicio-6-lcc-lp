@@ -1,0 +1,1 @@
+# exercicio-6-lcc-lp
